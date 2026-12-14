@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://synaema.github.io/mue/sitemap.xml
